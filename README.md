@@ -1,4 +1,7 @@
-# Sanskruti Sathe
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sanscraftscodes/sanscraftscodes/main/assets/sanskrutios-static.svg">
+  <img width="100%" alt="Sanskruti Sathe — Software Engineering, Applied ML and FinTech" src="https://raw.githubusercontent.com/sanscraftscodes/sanscraftscodes/main/assets/sanskrutios.svg">
+</picture>
 
 **Computer Science (Data Science) · Vishwakarma Institute of Technology, Pune · Class of 2028**
 
